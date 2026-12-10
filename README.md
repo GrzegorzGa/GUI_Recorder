@@ -1,0 +1,1 @@
+Jest to aplikacja do tworzenie funkcji w pythonie, które powtarzają nagranąsekwencję interakcji użytkownika z gui za pomocą myszki i klawiatury. Powtarzanie jest realizowane za pomocą symulowania myszki i klawiatury
