@@ -1,0 +1,55 @@
+***********************************************************************************************************
+Main Window
+
+New Function - Fname_Button
+Window Select - WinSelect_Button
+Click Capture - Click_Button
+Keyboard Capture - Key_button
+Text Capture - Txt_button
+Color Capture - Color_Button
+Wait For... - Wait_Button
+Run Function - RunFunc_Button
+Save - Save_Button
+
+Function name label - Fname_Label
+Selected Window Name - Win_label
+
+Text editor with builded script - textEdit
+
+Menu File: 
+	New	actionNew
+	Open	actionOpen
+	Save	actionSave
+	Run Function	actionRun
+	Function List	actionFunction_List
+
+Menu Tools:
+	Hotkeys		actionHotkeys
+	Window List	actionWindow_List
+	Header Section	actionHeader
+
+*****************************************************************************************************
+NewFunc_Window:
+
+Line edit for function name	lineEdit
+OK i Cancel button		buttonBox
+
+*****************************************************************************************************
+Head_Window:
+
+Text edit for header section for scripts	textEdit
+OK i Cancel button				buttonBox
+
+******************************************************************************************************
+Text_Capture_Window
+
+Variable name	lineEdit
+Convert enable	checkBox
+Conversion type		comboBox (Integer, Float)
+Ok, Cancel Buttons	buttonBox
+
+*****************************************************************************************************
+Wait_For_Window
+
+wait for text, window, color
+
