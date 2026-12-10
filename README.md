@@ -1,1 +1,2 @@
-Jest to aplikacja do tworzenie funkcji w pythonie, które powtarzają nagranąsekwencję interakcji użytkownika z gui za pomocą myszki i klawiatury. Powtarzanie jest realizowane za pomocą symulowania myszki i klawiatury
+Jest to aplikacja do tworzenie funkcji w pythonie, które powtarzają nagranąsekwencję interakcji użytkownika z gui za pomocą myszki i klawiatury. Powtarzanie jest realizowane za pomocą symulowania myszki i klawiatury. 
+Repo zawiera fajne pliki stylów qss, które chyba wykorzystuję także w aplikacji do sterowania linią ASTRA. Sprawdzićczy da się na nią coś przenieść - bo widzę, że tu mogąbyć fajniejsze paski tytułowe okienek
